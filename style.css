@@ -1,0 +1,84 @@
+
+body {
+  background-color: #0d0d0d;
+  color: #f2f2f2;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  animation: fadeIn 1s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #111, #000);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #00bfff;
+}
+
+p.subtitle {
+  color: #cccccc;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #1a1a1a;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  animation: fadeIn 1.5s ease-in forwards;
+}
+
+img.cover {
+  display: block;
+  margin: 0 auto 30px;
+  border-radius: 12px;
+  max-width: 100%;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+h2 {
+  color: #00bfff;
+  margin-top: 40px;
+}
+
+ul {
+  margin-left: 20px;
+  line-height: 1.8;
+}
+
+a.button {
+  display: inline-block;
+  background: #00bfff;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+a.button:hover {
+  background: #0099cc;
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  font-size: 0.9rem;
+}
